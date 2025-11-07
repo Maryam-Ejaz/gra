@@ -5,7 +5,7 @@ import Navigation from '@/components/navigation';
 import Footer from '@/components/footer';
 
 // Generate images dynamically from the gallery folder (1.jpeg to 64.jpeg)
-const images = Array.from({ length: 64 }, (_, i) => ({
+const images = Array.from({ length: 95 }, (_, i) => ({
   id: i + 1,
   url: `/images/gallery/${i + 1}.jpeg`, // Assuming images are located in public/images/gallery
   title: `GRA Event Image ${i + 1}`,
