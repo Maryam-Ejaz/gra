@@ -48,7 +48,8 @@ const executiveMembers: { name: string; designation: string; image: string; soci
     socials: {
       facebook: "https://www.facebook.com/ejaz.arif.16",
       youtube: "https://youtube.com/@falcon_insights?si=O0SF-vZZY5rJfsg7",
-      instagram: "https://www.instagram.com/ejaz_arif_?igsh=cTVyeGhmajlrMmZ0"
+      instagram: "https://www.instagram.com/ejaz_arif_?igsh=cTVyeGhmajlrMmZ0",
+      tiktok: "https://www.tiktok.com/@ejaz_arif?_r=1&_t=ZS-91CgdT623dd"
     }
   },
  
