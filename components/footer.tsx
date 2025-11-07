@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, youtube } from 'lucide-react';
+import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { SiTiktok } from 'react-icons/si';
 import Link from 'next/link';
@@ -35,7 +35,7 @@ export default function Footer() {
               <a href="https://x.com/GrwRefAssoc?t=7zLle7Irux83DEHlmVeBgQ&s=09" className="hover:text-[#00E083] transition-colors duration-300"><Twitter /></a>
               <a href="https://www.instagram.com/grw_refrigeration_association?igsh=MWh5bDA3NnBjMWVrZQ==" className="hover:text-[#00E083] transition-colors duration-300"><Instagram /></a>
               <a href="#" className="hover:text-[#00E083] transition-colors duration-300"><SiTiktok size={24} /></a>
-              <a href="https://www.youtube.com/@grwrefrigerationassociation" className="hover:text-[#00E083] transition-colors duration-300"><youtube /></a>
+              <a href="https://www.youtube.com/@grwrefrigerationassociation" className="hover:text-[#00E083] transition-colors duration-300"><Youtube /></a>
               <a
                 href="https://wa.me/923186430574" // WhatsApp direct link
                 className="hover:text-[#00E083] transition-colors duration-300"
