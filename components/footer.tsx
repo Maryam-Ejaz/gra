@@ -34,8 +34,8 @@ export default function Footer() {
               <a href="https://www.facebook.com/profile.php?id=100095064949367" className="hover:text-[#00E083] transition-colors duration-300"><Facebook /></a>
               <a href="https://x.com/GrwRefAssoc?t=7zLle7Irux83DEHlmVeBgQ&s=09" className="hover:text-[#00E083] transition-colors duration-300"><Twitter /></a>
               <a href="https://www.instagram.com/grw_refrigeration_association?igsh=MWh5bDA3NnBjMWVrZQ==" className="hover:text-[#00E083] transition-colors duration-300"><Instagram /></a>
-              <a href="#" className="hover:text-[#00E083] transition-colors duration-300"><SiTiktok size={24} /></a>
-              <a href="https://www.youtube.com/@grwrefrigerationassociation" className="hover:text-[#00E083] transition-colors duration-300"><Youtube /></a>
+              <a href="#" className="hover:text-[#00E083] transition-colors duration-300"><SiTiktok size={22} /></a>
+              <a href="https://www.youtube.com/@grwrefrigerationassociation" className="hover:text-[#00E083] transition-colors duration-300"><Youtube size={28} /></a>
               <a
                 href="https://wa.me/923186430574" // WhatsApp direct link
                 className="hover:text-[#00E083] transition-colors duration-300"
