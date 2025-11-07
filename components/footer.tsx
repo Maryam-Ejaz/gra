@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, youtube, } from 'lucide-react';
+import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, youtube } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { SiTiktok } from 'react-icons/si';
 import Link from 'next/link';
