@@ -52,31 +52,40 @@ export default function Navigation() {
         </div>
       </div>
 
-      {/* Mobile menu */}
+      {/* Mobile menu backdrop */}
       {isOpen && (
-        <div className="md:hidden fixed inset-0 top-20 bg-black backdrop-blur-lg z-50">
-          <div className="pt-2 pb-3 space-y-1">
-            <Link
-              href="/#about"
-              className="block px-4 py-2 text-black hover:bg-[#00E083]/20 transition-all duration-300"
-              onClick={() => setIsOpen(false)}
-            >
-              About
-            </Link>
-            <Link
-              href="/gallery"
-              className="block px-4 py-2 text-black hover:bg-[#00E083]/20 transition-all duration-300"
-              onClick={() => setIsOpen(false)}
-            >
-              Gallery
-            </Link>
-            <Link
-              href="#contact"
-              className="block px-4 py-2 text-black hover:bg-[#00E083]/20 transition-all duration-300"
-              onClick={() => setIsOpen(false)}
-            >
-              Contact
-            </Link>
+        <div
+          className="md:hidden fixed inset-x-0 top-20 bottom-0 z-40 backdrop-blur-xl bg-black/30"
+          onClick={() => setIsOpen(false)}
+        >
+          {/* Mobile menu */}
+          <div
+            className="fixed inset-x-0 top-20 bottom-0 z-50 flex flex-col justify-center items-center"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 shadow-2xl space-y-6">
+              <Link
+                href="/#about"
+                className="block text-[#444444] hover:text-[#00E083] transition-all duration-300 text-xl font-medium hover:scale-110"
+                onClick={() => setIsOpen(false)}
+              >
+                About
+              </Link>
+              <Link
+                href="/gallery"
+                className="block text-[#444444] hover:text-[#00E083] transition-all duration-300 text-xl font-medium hover:scale-110"
+                onClick={() => setIsOpen(false)}
+              >
+                Gallery
+              </Link>
+              <Link
+                href="#contact"
+                className="block text-[#444444] hover:text-[#00E083] transition-all duration-300 text-xl font-medium hover:scale-110"
+                onClick={() => setIsOpen(false)}
+              >
+                Contact
+              </Link>
+            </div>
           </div>
         </div>
       )}
